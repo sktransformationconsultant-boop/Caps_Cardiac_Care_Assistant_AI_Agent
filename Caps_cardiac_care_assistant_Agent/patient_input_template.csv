@@ -1,0 +1,4 @@
+Age,Sex,ChestPainType,RestingBP,Cholesterol,FastingBS,RestingECG,MaxHR,ExerciseAngina,Oldpeak,ST_Slope
+52,Male,2,130,250,0,1,160,0,1.2,2
+47,Female,1,120,220,0,0,150,0,0.8,1
+60,Male,3,140,280,1,1,145,1,2.0,0
